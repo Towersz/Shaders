@@ -14,9 +14,9 @@ Coleção de estudos de shaders feitos na **Unity 6 (6000.3.10f1)** com o **Univ
 
 ## 🌊 Água Estilizada
 
-<video src="videos/Agua.mp4" controls muted loop width="720"></video>
 
-▶️ [Ver vídeo: videos/Agua.mp4](videos/Agua.mp4)
+https://github.com/user-attachments/assets/8c6b2862-b0c3-489e-8fbc-d3790b2a9bb8
+
 
 Shader escrito em HLSL para o URP (`AguaEstilizadaURP.shader`), aplicado na malha `Agua.fbx`.
 
@@ -38,9 +38,11 @@ Shader escrito em HLSL para o URP (`AguaEstilizadaURP.shader`), aplicado na malh
 
 ## 🔥 Dissolve
 
-<video src="videos/Dissolve.mp4" controls muted loop width="720"></video>
 
-▶️ [Ver vídeo: videos/Dissolve.mp4](videos/Dissolve.mp4)
+
+https://github.com/user-attachments/assets/4840730b-046a-4e29-a9a3-36ff2900bf17
+
+
 
 Shader Graph (`Dissolve.shadergraph`) que faz o objeto "desmanchar" usando ruído.
 
@@ -58,9 +60,10 @@ Shader Graph (`Dissolve.shadergraph`) que faz o objeto "desmanchar" usando ruíd
 
 ## 🌱 Grama com Vento
 
-<video src="videos/Grass.mp4" controls muted loop width="720"></video>
 
-▶️ [Ver vídeo: videos/Grass.mp4](videos/Grass.mp4)
+https://github.com/user-attachments/assets/14719f61-71c8-4bed-baa4-d0b75c0d3685
+
+
 
 Shader Graph (`Grass Sway.shadergraph`) que balança a grama com o vento, deslocando os vértices.
 
@@ -72,11 +75,12 @@ Shader Graph (`Grass Sway.shadergraph`) que balança a grama com o vento, desloc
 
 ## ✨ Glow e Holograma
 
-![Glow nas bordas](videos/glow.png)
+<img width="971" height="629" alt="glow" src="https://github.com/user-attachments/assets/f4261867-7c71-4406-bb55-7e824123d94b" />
 
-<video src="videos/Hologram.mp4" controls muted loop width="720"></video>
 
-▶️ [Ver vídeo: videos/Hologram.mp4](videos/Hologram.mp4)
+https://github.com/user-attachments/assets/34eeee5a-4755-4848-a1c9-005a951becba
+
+
 
 Dois Shader Graphs baseados em **Fresnel Effect**, aplicados no robô *Blast Bot* (`Assets/Shader Graphs/Blast Bot`).
 
@@ -89,37 +93,6 @@ Dois Shader Graphs baseados em **Fresnel Effect**, aplicados no robô *Blast Bot
 - Propriedades: `Main Color`, `Main tex`, `Shield Lines Tex`, `Line Scale`, `Line Speed`, `Line Stregth`, `Rim Power`.
 
 ---
-
-## ⚡ Faíscas (Partículas)
-
-Sistema de partículas `vfx_Sparks_Loop.prefab` com o Shader Graph `ParticleAdditive_HDR.shadergraph` (aditivo com cor HDR, ideal com Bloom) e a textura `Beam_01.png`.
-
----
-
-## 📁 Estrutura
-
-```
-Assets/
-├── Shader Graphs/
-│   ├── Agua Estilizada/     # Shader HLSL de água + texturas + cena
-│   ├── Dissollve/           # Shader Graph de dissolve + DissolveController.cs
-│   ├── Grass/               # Grass Sway + Sub Graph de ruído
-│   ├── Glow e Holograma/    # Shiny Edge e Force Field
-│   └── Blast Bot/           # Modelo e texturas do robô usado nas demos
-├── Particulas/Spark/        # Faíscas com shader aditivo HDR
-├── Scripts/
-│   └── SimpleCameraController.cs   # Câmera livre para navegar nas cenas
-└── Settings/                # Configurações do URP (PC e Mobile)
-videos/                      # Vídeos e imagens de demonstração
-```
-
-## ▶️ Como abrir
-
-1. Instale a **Unity 6000.3.10f1** (ou mais recente da série 6000.3) pelo Unity Hub.
-2. Clone o repositório e adicione a pasta no Unity Hub.
-3. Abra uma das cenas da tabela no topo e aperte **Play**.
-4. Use o `SimpleCameraController` para se mover pela cena (botão direito do mouse + WASD).
-
 ## 🧰 Tecnologias
 
 - Unity 6 · Universal Render Pipeline 17.3
