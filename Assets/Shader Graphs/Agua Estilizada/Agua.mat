@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Agua
+  m_Shader: {fileID: 4800000, guid: e1d3c9da16ed8764a9940828c3377fbe, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _FoamMask:
+        m_Texture: {fileID: 2800000, guid: 7460ce3f53011884d815c003d91c9e8c, type: 3}
+        m_Scale: {x: 2, y: 2}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: 16799dd17c85539479b70a9721d19732, type: 3}
+        m_Scale: {x: 3, y: 0.3}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _FoamCutoff: 0.67
+    - _FoamSoftness: 0.234
+    - _FresnelPower: 3.1
+    - _Opacity: 0.84
+    - _SpecularPower: 76
+    - _SpecularStrength: 0.8
+    - _UVDistortion: 0.1073
+    - _WaveAmplitude: 0.09
+    - _WaveCrestFoam: 0.39
+    - _WaveFrequency: 6
+    - _WaveSpeed: 1
+    m_Colors:
+    - _DeepColor: {r: 0.04, g: 0.27999997, b: 0.56, a: 1}
+    - _FoamColor: {r: 0.94, g: 0.98999995, b: 1, a: 1}
+    - _FoamUVSpeed: {r: 0.03, g: -0.04, b: 0, a: 0}
+    - _FresnelColor: {r: 0.75, g: 0.95, b: 1, a: 1}
+    - _ShallowColor: {r: 0.17999998, g: 0.78, b: 0.88, a: 1}
+    - _UVSpeed1: {r: 0.06, g: 0, b: 0, a: 0}
+    - _UVSpeed2: {r: -0.06, g: 0.04, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
